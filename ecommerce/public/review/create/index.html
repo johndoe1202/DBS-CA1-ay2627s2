@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Create Review</title>
+  </head>
+  <body>
+    <nav>Welcome, <span id="navUsername"></span></nav>
+
+    <h1>Create Product Review</h1>
+
+    <form id="reviewForm">
+      <label for="productId">Product ID:</label>
+      <input type="number" id="productId" required />
+
+      <br /><br />
+
+      <label for="rating">Rating (1-5):</label>
+      <input type="number" id="rating" required />
+
+      <br /><br />
+
+      <label for="reviewText">Review Text:</label>
+      <textarea id="reviewText" required></textarea>
+
+      <br /><br />
+
+      <button type="submit">Create Review</button>
+    </form>
+
+    <p id="message"></p>
+
+    <script src="/review/create/script.js"></script>
+  </body>
+</html>
